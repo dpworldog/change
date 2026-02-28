@@ -1,0 +1,21 @@
+# ── Discord bot ───────────────────────────────────────────────────
+discord.py>=2.3.2
+
+# ── Selenium automation ───────────────────────────────────────────
+selenium>=4.18.0
+webdriver-manager>=4.0.1
+
+# ── HTTP / proxy ─────────────────────────────────────────────────
+requests>=2.31.0
+requests[socks]>=2.31.0        # SOCKS4/5 proxy support
+PySocks>=1.7.1                 # backend for requests[socks]
+
+# ── GUI (only needed when running main.py with a display) ─────────
+customtkinter>=5.2.2
+Pillow>=10.3.0                 # PIL — also used headless for CAPTCHA
+
+# ── Utilities ─────────────────────────────────────────────────────
+pycountry>=23.12.11
+
+# ── Async HTTP (used by AsyncAPIClient inside main.py) ────────────
+aiohttp>=3.9.3
